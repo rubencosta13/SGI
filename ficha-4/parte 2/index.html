@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Manipular Objetos (raycaster)</title>
+    <style>
+      body {
+        overflow: hidden;
+        margin: 0;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div>
+      <canvas id="meuCanvas"></canvas>
+    </div>
+
+    <!-- Scripts -->
+    <script
+      async
+      src="../../ThreeJS Projects/node_modules/es-module-shims.js"
+    ></script>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "../../ThreeJS Projects/node_modules/three/build/three.module.js",
+          "three/addons/": "../../ThreeJS Projects/node_modules/three/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module" defer src="./main.js"></script>
+  </body>
+</html>
